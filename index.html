@@ -1,111 +1,79 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>For My Love ❤️</title>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday ❤️</title>
 <style>
-*{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:linear-gradient(135deg,#16030b,#3b0b22,#17030d);color:#fff;overflow-x:hidden}
-.hidden{display:none!important}
-#lock{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;position:relative}
-.card{width:min(420px,100%);padding:32px 24px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);backdrop-filter:blur(14px);border-radius:28px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
-.heart{font-size:60px;animation:pulse 1.4s infinite}.card h1{margin:10px 0 8px;font-size:30px}.card p{opacity:.85}
-input{width:100%;padding:15px 16px;border-radius:14px;border:0;outline:0;font-size:18px;text-align:center;margin:14px 0;background:#fff;color:#222}
-button{border:0;border-radius:999px;padding:13px 22px;font-size:16px;font-weight:700;background:#ff4f8b;color:#fff;box-shadow:0 8px 25px rgba(255,79,139,.35);cursor:pointer}
-#error{color:#ffb4c9;min-height:24px}
-#main{min-height:100vh;padding-bottom:50px}
-.hero{text-align:center;padding:70px 18px 35px}.hero h1{font-size:clamp(38px,10vw,72px);margin:0;background:linear-gradient(90deg,#fff,#ff9dc0,#fff);-webkit-background-clip:text;color:transparent}
-.hero p{font-size:18px;opacity:.9;max-width:650px;margin:16px auto;line-height:1.6}
-.music{position:fixed;right:16px;top:16px;z-index:10}
-.music button{padding:11px 15px;background:rgba(255,79,139,.85);backdrop-filter:blur(10px)}
-.section{width:min(1000px,92%);margin:0 auto 38px}
-.message{padding:28px;border-radius:26px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.13);line-height:1.8;text-align:center;font-size:18px}
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.gallery img{width:100%;height:260px;object-fit:cover;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:.25s}
-.gallery img:hover{transform:scale(1.02)}
-.footer{text-align:center;opacity:.75;padding:30px 15px}
-.float{position:fixed;bottom:-30px;animation:rise linear forwards;pointer-events:none;z-index:1}
-@keyframes pulse{50%{transform:scale(1.08)}} @keyframes rise{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
-@media(max-width:600px){.gallery img{height:250px}.hero{padding-top:85px}}
-</style>
-</head>
-<body>
-<div id="lock">
-  <div class="card">
-    <div class="heart">❤️</div>
-    <h1>Only For You</h1>
-    <p>Ek chhota sa surprise hai... password daalo 💕</p>
-    <input id="pass" type="password" placeholder="Password">
-    <button onclick="unlock()">Open My Surprise 💖</button>
-    <div id="error"></div>
-    <small style="opacity:.6">Password is changeable in index.html</small>
-  </div>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,sans-serif;color:white;background:radial-gradient(circle at top,#5b1535,#17030d 70%);overflow-x:hidden}
+.screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:22px}.box{width:min(430px,100%);padding:30px 22px;text-align:center;border-radius:28px;background:#ffffff12;border:1px solid #ffffff22;backdrop-filter:blur(14px);box-shadow:0 20px 70px #0007}
+.heart{font-size:58px;animation:pulse 1.3s infinite}@keyframes pulse{50%{transform:scale(1.1)}}
+input{width:100%;padding:15px;border:0;border-radius:14px;text-align:center;font-size:17px;margin:15px 0}button{border:0;border-radius:999px;padding:13px 20px;background:#ff4f8b;color:#fff;font-weight:700;font-size:16px}
+#error{height:25px;color:#ffb5cb}.hidden{display:none!important}
+.page{min-height:100vh;padding:70px 18px 45px;text-align:center}.page h1{font-size:clamp(34px,9vw,60px);margin:0 0 18px}.message{max-width:720px;margin:auto;padding:28px 22px;border-radius:26px;background:#ffffff10;border:1px solid #ffffff1c;font-size:18px;line-height:1.8}
+.nav{display:flex;justify-content:center;gap:10px;margin:25px auto;flex-wrap:wrap}.nav button{background:#ffffff18;border:1px solid #ffffff25}.nav .active{background:#ff4f8b}
+.music{position:fixed;right:14px;top:14px;z-index:20}.music button{padding:10px 14px}
+.gallery{max-width:900px;margin:25px auto;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.gallery img{width:100%;height:260px;object-fit:cover;border-radius:18px}
+.float{position:fixed;bottom:-30px;animation:rise linear forwards;pointer-events:none;z-index:1}@keyframes rise{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@media(max-width:600px){.gallery img{height:230px}}
+</style></head><body>
+
+<div id="lock" class="screen"><div class="box">
+<div class="heart">❤️</div><h1>Only For You</h1><p>Ek chhota sa surprise hai... password daalo 💕</p>
+<input id="pass" type="password" placeholder="Password"><button onclick="unlock()">Open My Surprise 💖</button>
+<div id="error"></div><small>Birthday surprise 🎀</small>
+</div></div>
+
+<div id="site" class="hidden">
+<audio id="song" loop preload="auto"><source src="song.mp3" type="audio/mpeg"></audio>
+<div class="music"><button id="music" onclick="toggleMusic()">🎵 Music</button></div>
+
+<section id="p1" class="page">
+<div style="font-size:25px">✨ 💗 ✨</div>
+<h1>Happy Birthday, My Love ❤️</h1>
+<div class="message">
+<b>Happy birthday mere bache 😚🫂💗</b><br><br>
+Wish you very very happy birthday 🎀🎁🎂<br><br>
+I am very happy because today’s my cutest baby’s birthday 🫣😚🥳
 </div>
+<div class="nav"><button class="active" onclick="show(1)">💌 Message 1</button><button onclick="show(2)">💗 Message 2</button><button onclick="show(3)">📸 Memories</button></div>
+</section>
 
-<div id="main" class="hidden">
-  <div class="music"><button onclick="toggleMusic()" id="musicBtn">🎵 Music</button></div>
-  <audio id="song" loop preload="auto"><source src="song.mp3" type="audio/mpeg"></audio>
-
-  <section class="hero">
-    <div style="font-size:26px">✨ 💗 ✨</div>
-    <h1>Happy Birthday, My Love ❤️</h1>
-    <p>Some people make life beautiful just by being in it... and you're my favourite person. 🥹💕</p>
-  </section>
-
-  <section class="section">
-    <div class="message">
-      <b>Happy birthday mere bache 😚🫂💗</b><br><br>
-      Wish you very very happy birthday 🎀🎁🎂<br><br>
-      I am very happy because today’s my cutest baby’s birthday 🫣😚🥳<br><br>
-      Meri pagal si patni ji, aapka pati aapko sachi me bahut bahut pyaar karta hai. ❤️<br><br>
-      Bby sorry, me kabhi kabhi gussa karta hu, par bby sachi me main apni patni se bahut pyaar karta hu, tabhi karta hu itna gussa bhi. 😚<br><br>
-      Aaj meri patni ka birthday hai to main bahut khus hu or me chahta hu meri patni bhi aaj ke din khus rahe or ye din enjoy kare 😊 taki aaj ka din ek good memory ban jaye. 😚<br><br>
-      Bby samajh ni aa raha kya bolu, kuchh explain hi ni kar pa raha yrr 😅<br><br>
-      Bas bby ji last me yehi bolunga...<br><br>
-      <b>I really love you meri pagal 😚 Love you so much 😊🫂💗</b><br><br>
-      Or ek bar fir se... <b>Happy Birthday meri pagal 😚🫂💗</b>
-    </div>
-  </section>
-
-  <section class="section">
-    <h2 style="text-align:center;font-size:30px">Our Little Memories 📸</h2>
-    <div class="gallery">
-      <img src="photos/photo1.jpeg"><img src="photos/photo2.jpeg">
-      <img src="photos/photo3.jpeg"><img src="photos/photo4.jpeg">
-      <img src="photos/photo5.jpeg"><img src="photos/photo6.jpeg">
-      <img src="photos/photo7.jpeg"><img src="photos/photo8.jpeg">
-      <img src="photos/photo9.jpeg"><img src="photos/photo10.jpeg">
-    </div>
-  </section>
-
-  <div class="footer">Made with all my love, just for you ❤️</div>
+<section id="p2" class="page hidden">
+<h1>For My Pagal Patni ❤️</h1>
+<div class="message">
+Meri pagal si patni ji aapka pati aapko sachi me bahut bahut pyaar karta hai. 😚🫂💗<br><br>
+Bby sorry me kabhi kabhi gussa karta hu par bby sachi me main apni patni se bahut pyaar karta hu tabhi karta hu itna gussa bi. 😚<br><br>
+Aaj meri patni ka birthday hai to main bahut khus hu or me chahta hu meri patni bi aaj ke din khus rahe or ye din enjoy kre 😊 taki aaj ka din ek good memory ban jaye 😚<br><br>
+Bby samjh ni aara kya bolu kuchh explain hi ni kar pa raha yrr 😅<br><br>
+Bs bby ji last me yehi bolu ga...<br><br>
+<b>I really love you meri pagal 😚<br>Love you so much 😊🫂💗</b><br><br>
+Or ek bar fir se <b>happy birthday meri pagal 😚🫂💗</b>
 </div>
+<div class="nav"><button onclick="show(1)">🎀 Message 1</button><button class="active" onclick="show(2)">💗 Message 2</button><button onclick="show(3)">📸 Memories</button></div>
+</section>
+
+<section id="p3" class="page hidden">
+<h1>Our Little Memories 📸</h1>
+<div class="gallery">
+<img src="photo1.jpeg" alt="Memory 1">
+<img src="photo2.jpeg" alt="Memory 2">
+<img src="photo3.jpeg" alt="Memory 3">
+<img src="photo4.jpeg" alt="Memory 4">
+<img src="photo5.jpeg" alt="Memory 5">
+<img src="photo6.jpeg" alt="Memory 6">
+<img src="photo7.jpeg" alt="Memory 7">
+<img src="photo8.jpeg" alt="Memory 8">
+<img src="photo9.jpeg" alt="Memory 9">
+<img src="photo10.jpeg" alt="Memory 10">
+</div>
+<div class="nav"><button onclick="show(1)">🎀 Message 1</button><button onclick="show(2)">💗 Message 2</button><button class="active" onclick="show(3)">📸 Memories</button></div>
+</section></div>
 
 <script>
-const PASSWORD="6 September 2022"; // <-- YAHAN PASSWORD CHANGE KAR SAKTE HO
-const song=document.getElementById('song');
-function unlock(){
-  const p=document.getElementById('pass').value;
-  if(p===PASSWORD){
-    document.getElementById('lock').classList.add('hidden');
-    document.getElementById('main').classList.remove('hidden');
-    song.play().catch(()=>{});
-    document.getElementById('musicBtn').textContent="🔊 Music On";
-    setInterval(heart,700);
-  }else document.getElementById('error').textContent="Wrong password 😜 Try again ❤️";
-}
-function toggleMusic(){
-  if(song.paused){song.play();document.getElementById('musicBtn').textContent="🔊 Music On"}
-  else{song.pause();document.getElementById('musicBtn').textContent="🔇 Music Off"}
-}
-function heart(){
-  const e=document.createElement('div'); e.className='float';
-  e.textContent=['❤️','💗','💕','💖','✨'][Math.floor(Math.random()*5)];
-  e.style.left=Math.random()*100+'vw'; e.style.fontSize=(16+Math.random()*20)+'px';
-  e.style.animationDuration=(4+Math.random()*4)+'s';
-  document.body.appendChild(e); setTimeout(()=>e.remove(),8000);
-}
-document.getElementById('pass').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
-</script>
-</body>
-</html>
+const PASSWORD="6 September 2022";
+const song=document.getElementById("song");
+function unlock(){if(document.getElementById("pass").value===PASSWORD){document.getElementById("lock").classList.add("hidden");document.getElementById("site").classList.remove("hidden");song.play().catch(()=>{});setInterval(heart,700)}else document.getElementById("error").textContent="Wrong password 😜❤️"}
+function toggleMusic(){if(song.paused){song.play();document.getElementById("music").textContent="🔊 Music On"}else{song.pause();document.getElementById("music").textContent="🔇 Music Off"}}
+function show(n){[1,2,3].forEach(i=>document.getElementById("p"+i).classList.toggle("hidden",i!==n));scrollTo(0,0)}
+function heart(){let e=document.createElement("div");e.className="float";e.textContent=["❤️","💗","💕","💖","✨"][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+"vw";e.style.fontSize=16+Math.random()*20+"px";e.style.animationDuration=4+Math.random()*4+"s";document.body.appendChild(e);setTimeout(()=>e.remove(),8000)}
+document.getElementById("pass").addEventListener("keydown",e=>{if(e.key==="Enter")unlock()});
+</script></body></html>
